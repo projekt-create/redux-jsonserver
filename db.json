@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Hus",
+      "surname": "Haydav",
+      "phone": "+998901112233",
+      "email": "husan@gmail.com",
+      "country": "Uzbekistan",
+      "img": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Komila",
+      "surname": "Xamrayeva",
+      "phone": "+998903334455",
+      "email": "komila@gmail.com",
+      "country": "Uzbekistan",
+      "img": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Madina",
+      "surname": "Ismoilova",
+      "phone": "+998906667788",
+      "email": "madina@gmail.com",
+      "country": "Uzbekistan",
+      "img": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Aziza",
+      "surname": "Qodirova",
+      "phone": "+998908889900",
+      "email": "aziza@gmail.com",
+      "country": "Uzbekistan",
+      "img": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Bekzod",
+      "surname": "Nazarov",
+      "phone": "+998909990011",
+      "email": "bekzod@gmail.com",
+      "country": "Uzbekistan",
+      "img": "https://randomuser.me/api/portraits/men/9.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Shahnoza",
+      "surname": "Abdullayeva",
+      "phone": "+998901010101",
+      "email": "shahnoza@gmail.com",
+      "country": "Uzbekistan",
+      "img": "https://randomuser.me/api/portraits/women/10.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
